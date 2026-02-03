@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For Theo 💘</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(#ffd6e8, #fff0f6);
+  text-align: center;
+  padding-top: 120px;
+}
+
+.card {
+  background: white;
+  max-width: 500px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+button {
+  font-size: 18px;
+  padding: 12px 22px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  margin: 10px;
+}
+
+#yesBtn {
+  background: #ff4d88;
+  color: white;
+}
+
+#noBtn {
+  background: #ddd;
+  position: absolute;
+}
+
+#nextBtn {
+  display: none;
+  background: #8b5cf6;
+  color: white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+  <h1>Theo 💖</h1>
+  <h2>Will you be my Valentine?</h2>
+
+  <button id="yesBtn" onclick="yesClick()">Yes 💘</button>
+  <button id="noBtn" onmouseover="moveNo()">No 🙃</button>
+
+  <p id="response"></p>
+
+  <button id="nextBtn" onclick="goNext()">Next ➡️</button>
+</div>
+
+<script>
+function moveNo() {
+  const btn = document.getElementById("noBtn");
+  btn.style.left = Math.random() * 70 + "vw";
+  btn.style.top = Math.random() * 70 + "vh";
+}
+
+function yesClick() {
+  document.getElementById("response").innerText =
+    "I knew u would say yes 💕";
+  document.getElementById("nextBtn").style.display = "inline-block";
+}
+
+function goNext() {
+  window.location.href = "secret.html";
+}
+</script>
+
+</body>
+</html>
